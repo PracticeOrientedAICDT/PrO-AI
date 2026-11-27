@@ -1,13 +1,5 @@
 [
   {
-    "listing": "/cohort_2024.html",
-    "items": [
-      "/cohort_2024_students/student_1.html",
-      "/cohort_2024_students/student_2.html",
-      "/cohort_2024_students/student_3.html"
-    ]
-  },
-  {
     "listing": "/people.html",
     "items": [
       "/people/cohort_2024.html",
@@ -25,6 +17,7 @@
       "/newsletter_issues/cdt_weekly_newsletter-03-11-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-07-08-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-09-10-2026.html",
+      "/newsletter_issues/cdt_weekly_newsletter-09-11-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-10-07-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-16-03-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-16-10-2026.html",
@@ -35,7 +28,16 @@
       "/newsletter_issues/cdt_weekly_newsletter-23-09-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-24-07-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-26-03-2026.html",
+      "/newsletter_issues/cdt_weekly_newsletter-27-11-2026.html",
       "/newsletter_issues/cdt_weekly_newsletter-28-09-2026.html"
+    ]
+  },
+  {
+    "listing": "/cohort_2024.html",
+    "items": [
+      "/cohort_2024_students/student_1.html",
+      "/cohort_2024_students/student_2.html",
+      "/cohort_2024_students/student_3.html"
     ]
   }
 ]
